@@ -1,0 +1,1 @@
+openocd -f interface/cmsis-dap.cfg -f target/stm32f4x.cfg -c "program build/Debug/407flow.elf verify reset exit"
